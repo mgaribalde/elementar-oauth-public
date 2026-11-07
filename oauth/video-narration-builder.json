@@ -1,0 +1,15 @@
+{
+  "client_id": "https://mgaribalde.github.io/elementar-oauth-public/oauth/video-narration-builder.json",
+  "client_name": "Video Narration Builder Elementar",
+  "redirect_uris": [
+    "http://127.0.0.1:49187/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
